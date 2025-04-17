@@ -17,6 +17,8 @@ In the development of the To-Do List application, user story estimation and prio
 | 10 | As a registered user, I want to view only my pending tasks so that I can focus on what’s left to do. | 2                  | Medium   |
 | 11 | As a registered user, I want to edit my account details (such as name, email, or password). | 5                  | Medium   |
 | 12 | As a registered user, I want to delete my account so that I can permanently remove my data. | 5                  | Low      |
+| 13 | As a registered user, I want to view the progress of my task completion in a visual progress bar, so that I can easily track my accomplishments throughout the day. | 3             | Medium    |
+| 14 | As a registered user, I want to search only specific tasks from the tasks list, so that I can easily view them. | 2               | High     |
 
 ## Explanation
 
@@ -51,10 +53,16 @@ In the development of the To-Do List application, user story estimation and prio
 * Explanation: Allows users to focus on what still needs to be done. Similar to viewing completed tasks, it’s medium priority and complements the task management features with simple filtering logic.
 
 * US11 – Edit Account Details
-* Explanation: Lets users manage their personal information like name, email, or password. Medium priority due to the need for secure authentication and validation logic, especially for sensitive fields like password updates.
+* Explanation: Let users manage their personal information like name, email, or password. Medium priority due to the need for secure authentication and validation logic, especially for sensitive fields like password updates.
 
 * US12 – Delete Account
 * Explanation: Gives users control to permanently delete their accounts and personal data, aligning with data privacy best practices. Lower priority since it's not core functionality, but still important for user trust and compliance.
+
+* US13 - View Progress with a Visual Progress Bar
+* This feature introduces a visual progress bar to help users easily track the percentage of completed tasks, promoting motivation and productivity within the to-do list application.
+
+* US14 - Search Specific Tasks
+* As a registered user, I want to search only specific tasks from the tasks list, so that I can easily view them.
 
 
 
