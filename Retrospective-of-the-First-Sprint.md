@@ -8,7 +8,7 @@
 | **Completed Items**      | - Project setup (frontend/backend)<br>- Wireframe designing<br>- User registration<br>- User login implementation<br>- User logout implementation<br>- Delete user implementation<br>- Edit user implementation<br>- Add task implementation |
 | **Items Not Completed**  | None                                                                                                                                               |
 | **What Went Well**       | - Consistent communication and daily stand-ups<br>- Strong coordination between frontend and backend teams                                        |
-| **Challenges**           | - Initial setup delays due to environment configuration<br>- Ambiguity in user story definitions<br>- Limited test coverage due to time constraints |
-| **Learnings**            | - Early API and UI contract discussions improve integration<br>- Daily stand-ups help identify blockers early                                      |
-| **Actions for Improvement** | - Allocate time for unit tests during each task<br>- Improve initial effort estimation through better planning and team discussion               |
-| **Next Sprint Goals**    | - Set up CI pipeline<br>- Enhance UI/UX for task components<br>- Implement task management core features<br>- Increase unit test coverage          |
+| **Challenges**           | - Initial setup delays due to environment configuration issues<br> -Ambiguity in user story definitions caused some rework<br> Limited test coverage due to time constraints<br> CI/CD integration issues<br>
+| **Learnings**            | - Early API and UI contract discussions improve the integration flow<br> -Daily stand-ups are effective in identifying blockers early<br> - Git strategies
+| **Actions for Improvement** | Allocate time for writing and maintaining unit tests during each task<br> Improve initial effort estimation with team discussion and planning
+| **Next Sprint Goals**    | - Enhance UI/UX for task components<br>- Implement task management core features<br>- Increase unit test coverage          |
